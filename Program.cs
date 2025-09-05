@@ -36,7 +36,7 @@ namespace TaskManagerConsole
         }
         static void Filter(List<TaskBase> Task)
         {
-            byte num = byte.Parse(Console.ReadLine());
+            byte num;
             while (!byte.TryParse(Console.ReadLine(), out num) || num < 1 || num > 3)
                 Console.WriteLine("Некорректный ввод! Введите 1, 2 или 3:");
             for (int i = 0; i < Task.LongCount(); i++)
